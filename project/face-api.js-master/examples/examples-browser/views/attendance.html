@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.100.2/css/materialize.css">
+    <script type="text/javascript" src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.100.2/js/materialize.min.js"></script>
+</head>
+
+<body>
+    <div id="navbar"></div>
+    <div class="center-content page-container">
+        <div class="progress" id="loader">
+            <div class="indeterminate"></div>
+        </div>
+        <div class="row">
+            <form class="col s12">
+                <h4 class="center-align">출석</h4>
+            </form>
+        </div>
+        <!-- Webcam Container -->
+        <div class="row">
+            <video id="webcam" width="640" height="480" autoplay></video>
+        </div>
+        <div class="row">
+            <button class="btn waves-effect waves-light" onclick="startWebcam()">출석</button>
+            <button class="btn waves-effect waves-light" onclick="captureAndPredict()">캡처</button>
+        </div>
+        <div class="row">
+            <h5 id="attendanceResult"></h5>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const username = getCookie("username");
+            if (username) {
+                console.log("Saved to cookie: username =", username);
+            } else {
+                console.log("Username not found in cookie");
+            }
+        });
+
+        let webcamStream;
+
+        function startWebcam() {
+            navigator.mediaDevices.getUserMedia({ video: true })
+                .then(function (stream) {
+                    webcamStream = stream;
+                    const video = document.getElementById('webcam');
+                    video.srcObject = stream;
+                })
+                .catch(function (err) {
+                    console.log("An error occurred: " + err);
+                });
+        }
+
+        function captureAndPredict() {
+            const canvas = document.createElement('canvas');
+            canvas.width = 640;
+            canvas.height = 480;
+            const context = canvas.getContext('2d');
+            context.drawImage(document.getElementById('webcam'), 0, 0, 640, 480);
+
+            const imgUrl = canvas.toDataURL('image/jpeg', 0.95);
+
+            $.ajax({
+                type: "POST",
+                url: "http://localhost:5000/predict",
+                data: {
+                    image: imgUrl
+                },
+                success: function (data) {
+                    const actualName = getCookie("username");
+
+                    console.log("Predicted Name:", data.predictedName);
+                    console.log("Actual Name:", actualName);
+
+                    if (data.predictedName === actualName) {
+                        document.getElementById("attendanceResult").innerText = "출석 완료!";
+                    } else {
+                        document.getElementById("attendanceResult").innerText = "출석 실패! 다시 시도해 주세요.";
+                    }
+                }
+            });
+        }
+
+        function getCookie(name) {
+            const value = "; " + document.cookie;
+            console.log("Current cookies:", document.cookie);
+            const parts = value.split("; " + name + "=");
+            if (parts.length == 2) return parts.pop().split(";").shift();
+        }
+
+    </script>
+</body>
+
+</html>

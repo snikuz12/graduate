@@ -1,0 +1,18 @@
+
+Installation Directory: D:\graduate\PostgreSQL\16
+Server Installation Directory: D:\graduate\PostgreSQL\16
+Data Directory: D:\graduate\PostgreSQL\16\data
+Database Port: 5432
+Database Superuser: postgres
+Operating System Account: NT AUTHORITY\NetworkService
+Database Service: postgresql-x64-16
+Command Line Tools Installation Directory: D:\graduate\PostgreSQL\16
+pgAdmin4 Installation Directory: D:\graduate\PostgreSQL\16\pgAdmin 4
+Stack Builder Installation Directory: D:\graduate\PostgreSQL\16\stackbuilder
+Installation Log: C:\Users\sniku\AppData\Local\Temp\install-postgresql.log
+===== Installation completed at: 2023-09-19(YYYY-MM-DD) - 21:19:14(HH:MM:SS) =====
+                            
+===== Server uninstallation completed at: 2024-07-12(YYYY-MM-DD) - 10:45:45(HH:MM:SS) =====
+            
+===== Stack Builder uninstallation completed at: 2024-07-12(YYYY-MM-DD) - 10:45:49(HH:MM:SS) =====
+            

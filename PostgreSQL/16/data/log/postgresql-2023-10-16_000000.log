@@ -1,0 +1,138 @@
+2023-10-16 04:56:39.018 KST [6944] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: time
+2023-10-16 04:56:40.064 KST [6944] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 7°³(0.0%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 0.651 s, µ¿±âÈ­½Ã°£: 0.228 s, ÀüÃ¼½Ã°£: 1.047 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 8, ÃÖÀå½Ã°£: 0.119 s, Æò±Õ½Ã°£: 0.029 s; ½ÇÁ¦ÀÛ¾÷·®: 27 kB, ¿¹»óÇÑÀÛ¾÷·®: 48 kB; lsn=0/3A27E50, redo lsn=0/3A27E18
+2023-10-16 05:01:39.067 KST [6944] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: time
+2023-10-16 05:01:40.628 KST [6944] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 12°³(0.1%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 0.980 s, µ¿±âÈ­½Ã°£: 0.197 s, ÀüÃ¼½Ã°£: 1.561 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 12, ÃÖÀå½Ã°£: 0.045 s, Æò±Õ½Ã°£: 0.017 s; ½ÇÁ¦ÀÛ¾÷·®: 66 kB, ¿¹»óÇÑÀÛ¾÷·®: 66 kB; lsn=0/3A38758, redo lsn=0/3A38720
+2023-10-16 05:06:39.636 KST [6944] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: time
+2023-10-16 05:06:41.572 KST [6944] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 13°³(0.1%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 1.298 s, µ¿±âÈ­½Ã°£: 0.176 s, ÀüÃ¼½Ã°£: 1.937 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 10, ÃÖÀå½Ã°£: 0.031 s, Æò±Õ½Ã°£: 0.018 s; ½ÇÁ¦ÀÛ¾÷·®: 53 kB, ¿¹»óÇÑÀÛ¾÷·®: 64 kB; lsn=0/3A45D50, redo lsn=0/3A45D18
+2023-10-16 05:09:29.382 KST [10248] ì˜¤ë¥˜:  "students" í…Œì´ë¸”ì˜ ìë£Œ ê°±ì‹ , ì‚­ì œ ì‘ì—…ì´ "student_photos_student_id_fkey" ì°¸ì¡°í‚¤(foreign key) ì œì•½ ì¡°ê±´ - "student_photos" í…Œì´ë¸” - ì„ ìœ„ë°˜í–ˆìŠµë‹ˆë‹¤
+2023-10-16 05:09:29.382 KST [10248] ìƒì„¸ì •ë³´:  (student_number)=(2017304085) í‚¤ê°€ "student_photos" í…Œì´ë¸”ì—ì„œ ì—¬ì „íˆ ì°¸ì¡°ë©ë‹ˆë‹¤.
+2023-10-16 05:09:29.382 KST [10248] ëª…ë ¹ êµ¬ë¬¸:  DELETE FROM students WHERE student_seq = '46';
+2023-10-16 05:11:39.581 KST [6944] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: time
+2023-10-16 05:11:41.498 KST [6944] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 13°³(0.1%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 1.314 s, µ¿±âÈ­½Ã°£: 0.214 s, ÀüÃ¼½Ã°£: 1.918 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 10, ÃÖÀå½Ã°£: 0.108 s, Æò±Õ½Ã°£: 0.022 s; ½ÇÁ¦ÀÛ¾÷·®: 54 kB, ¿¹»óÇÑÀÛ¾÷·®: 63 kB; lsn=0/3A53818, redo lsn=0/3A537E0
+2023-10-16 05:46:39.560 KST [6944] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: time
+2023-10-16 05:46:41.383 KST [6944] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 12°³(0.1%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 1.204 s, µ¿±âÈ­½Ã°£: 0.215 s, ÀüÃ¼½Ã°£: 1.824 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 10, ÃÖÀå½Ã°£: 0.052 s, Æò±Õ½Ã°£: 0.022 s; ½ÇÁ¦ÀÛ¾÷·®: 55 kB, ¿¹»óÇÑÀÛ¾÷·®: 63 kB; lsn=0/3A61618, redo lsn=0/3A615E0
+2023-10-16 06:14:57.973 KST [10248] ì˜¤ë¥˜:  êµ¬ë¬¸ ì˜¤ë¥˜, "student_db" ë¶€ê·¼ 1 ë²ˆì§¸ ë¬¸ì ë¶€ê·¼
+2023-10-16 06:14:57.973 KST [10248] ëª…ë ¹ êµ¬ë¬¸:  student_db=#  DELETE FROM students WHERE student_seq = '48';
+2023-10-16 06:15:01.295 KST [10248] ì˜¤ë¥˜:  êµ¬ë¬¸ ì˜¤ë¥˜, "student_db" ë¶€ê·¼ 1 ë²ˆì§¸ ë¬¸ì ë¶€ê·¼
+2023-10-16 06:15:01.295 KST [10248] ëª…ë ¹ êµ¬ë¬¸:  student_db=#  DELETE FROM students WHERE student_seq = '47';
+2023-10-16 06:15:19.459 KST [10248] ì˜¤ë¥˜:  êµ¬ë¬¸ ì˜¤ë¥˜, "í…Œì´ë¸”" ë¶€ê·¼ 1 ë²ˆì§¸ ë¬¸ì ë¶€ê·¼
+2023-10-16 06:15:19.459 KST [10248] ëª…ë ¹ êµ¬ë¬¸:  í…Œì´ë¸” ë‚´ìš© í™•ì¸
+	SELECT * FROM students;
+2023-10-16 06:16:39.406 KST [6944] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: time
+2023-10-16 06:16:40.228 KST [6944] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 6°³(0.0%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 0.553 s, µ¿±âÈ­½Ã°£: 0.118 s, ÀüÃ¼½Ã°£: 0.823 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 7, ÃÖÀå½Ã°£: 0.038 s, Æò±Õ½Ã°£: 0.017 s; ½ÇÁ¦ÀÛ¾÷·®: 27 kB, ¿¹»óÇÑÀÛ¾÷·®: 59 kB; lsn=0/3A68568, redo lsn=0/3A68530
+2023-10-16 06:26:39.253 KST [6944] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: time
+2023-10-16 06:26:40.828 KST [6944] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 9°³(0.1%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 0.880 s, µ¿±âÈ­½Ã°£: 0.210 s, ÀüÃ¼½Ã°£: 1.576 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 9, ÃÖÀå½Ã°£: 0.031 s, Æò±Õ½Ã°£: 0.024 s; ½ÇÁ¦ÀÛ¾÷·®: 35 kB, ¿¹»óÇÑÀÛ¾÷·®: 57 kB; lsn=0/3A714D0, redo lsn=0/3A71498
+2023-10-16 06:33:09.699 KST [10248] ë¡œê·¸:  í´ë¼ì´ì–¸íŠ¸ì—ê²Œ ë°ì´í„°ë¥¼ ë°›ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤: An existing connection was forcibly closed by the remote host.
+	
+2023-10-17 04:16:22.746 KST [6944] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: time
+2023-10-17 04:16:23.827 KST [6944] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 10°³(0.1%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 0.747 s, µ¿±âÈ­½Ã°£: 0.167 s, ÀüÃ¼½Ã°£: 1.082 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 10, ÃÖÀå½Ã°£: 0.068 s, Æò±Õ½Ã°£: 0.017 s; ½ÇÁ¦ÀÛ¾÷·®: 29 kB, ¿¹»óÇÑÀÛ¾÷·®: 54 kB; lsn=0/3A78B70, redo lsn=0/3A78B38
+2023-10-17 06:16:23.049 KST [6944] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: time
+2023-10-17 06:16:23.982 KST [6944] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 7°³(0.0%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 0.646 s, µ¿±âÈ­½Ã°£: 0.101 s, ÀüÃ¼½Ã°£: 0.934 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 7, ÃÖÀå½Ã°£: 0.026 s, Æò±Õ½Ã°£: 0.015 s; ½ÇÁ¦ÀÛ¾÷·®: 28 kB, ¿¹»óÇÑÀÛ¾÷·®: 51 kB; lsn=0/3A7FC50, redo lsn=0/3A7FC18
+2023-10-17 06:21:23.986 KST [6944] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: time
+2023-10-17 06:21:24.797 KST [6944] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 5°³(0.0%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 0.434 s, µ¿±âÈ­½Ã°£: 0.214 s, ÀüÃ¼½Ã°£: 0.811 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 4, ÃÖÀå½Ã°£: 0.115 s, Æò±Õ½Ã°£: 0.054 s; ½ÇÁ¦ÀÛ¾÷·®: 7 kB, ¿¹»óÇÑÀÛ¾÷·®: 47 kB; lsn=0/3A818A8, redo lsn=0/3A81870
+2023-10-17 06:26:23.800 KST [6944] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: time
+2023-10-17 06:26:25.371 KST [6944] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 10°³(0.1%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 0.997 s, µ¿±âÈ­½Ã°£: 0.179 s, ÀüÃ¼½Ã°£: 1.571 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 10, ÃÖÀå½Ã°£: 0.044 s, Æò±Õ½Ã°£: 0.018 s; ½ÇÁ¦ÀÛ¾÷·®: 61 kB, ¿¹»óÇÑÀÛ¾÷·®: 61 kB; lsn=0/3A90F68, redo lsn=0/3A90F30
+TopMemoryContext: 97664 total in 5 blocks; 15024 free (5 chunks); 82640 used
+  smgr relation table: 16384 total in 2 blocks; 4640 free (2 chunks); 11744 used
+  PgStat Shared Ref Hash: 7216 total in 2 blocks; 688 free (0 chunks); 6528 used
+  PgStat Shared Ref: 1024 total in 1 blocks; 328 free (0 chunks); 696 used
+  PgStat Pending: 4096 total in 3 blocks; 2168 free (6 chunks); 1928 used
+  Postmaster: 8192 total in 1 blocks; 7928 free (0 chunks); 264 used
+    ident parser context: 1024 total in 1 blocks; 760 free (0 chunks); 264 used
+    hba parser context: 17408 total in 5 blocks; 7896 free (7 chunks); 9512 used
+  TopTransactionContext: 8192 total in 1 blocks; 5104 free (9 chunks); 3088 used
+  TransactionAbortContext: 32768 total in 1 blocks; 32504 free (0 chunks); 264 used
+  Portal hash: 8192 total in 1 blocks; 592 free (0 chunks); 7600 used
+  TopPortalContext: 8192 total in 1 blocks; 7928 free (0 chunks); 264 used
+  Relcache by OID: 16384 total in 2 blocks; 7712 free (2 chunks); 8672 used
+  CacheMemoryContext: 262144 total in 6 blocks; 160 free (2 chunks); 261984 used
+    index info: 2048 total in 2 blocks; 760 free (2 chunks); 1288 used: pg_rewrite_rel_rulename_index
+    index info: 2048 total in 2 blocks; 760 free (2 chunks); 1288 used: pg_ts_parser_prsname_index
+    index info: 2048 total in 2 blocks; 760 free (2 chunks); 1288 used: pg_ts_config_cfgname_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_ts_parser_oid_index
+    index info: 2048 total in 2 blocks; 728 free (1 chunks); 1320 used: pg_publication_rel_prrelid_prpubid_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_operator_oid_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_namespace_nspname_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_ts_template_oid_index
+    index info: 3072 total in 2 blocks; 1232 free (3 chunks); 1840 used: pg_amop_opr_fam_index
+    index info: 3072 total in 2 blocks; 1200 free (3 chunks); 1872 used: pg_default_acl_role_nsp_obj_index
+    index info: 3072 total in 2 blocks; 1232 free (3 chunks); 1840 used: pg_collation_name_enc_nsp_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_publication_rel_oid_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_range_rngtypid_index
+    index info: 2048 total in 2 blocks; 760 free (2 chunks); 1288 used: pg_ts_dict_dictname_index
+    index info: 2048 total in 2 blocks; 760 free (2 chunks); 1288 used: pg_type_typname_nsp_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_opfamily_oid_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_statistic_ext_oid_index
+    index info: 2048 total in 2 blocks; 728 free (1 chunks); 1320 used: pg_statistic_ext_data_stxoid_inh_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_class_oid_index
+    index info: 3072 total in 2 blocks; 1232 free (3 chunks); 1840 used: pg_proc_proname_args_nsp_index
+    index info: 1024 total in 1 blocks; 40 free (0 chunks); 984 used: pg_partitioned_table_partrelid_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_range_rngmultitypid_index
+    index info: 2048 total in 2 blocks; 760 free (2 chunks); 1288 used: pg_transform_type_lang_index
+    index info: 2048 total in 2 blocks; 760 free (2 chunks); 1288 used: pg_attribute_relid_attnum_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_proc_oid_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_language_oid_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_namespace_oid_index
+    index info: 3072 total in 2 blocks; 1168 free (3 chunks); 1904 used: pg_amproc_fam_proc_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_foreign_server_name_index
+    index info: 2048 total in 2 blocks; 760 free (2 chunks); 1288 used: pg_attribute_relid_attnam_index
+    index info: 2048 total in 2 blocks; 728 free (1 chunks); 1320 used: pg_publication_namespace_pnnspid_pnpubid_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_conversion_oid_index
+    index info: 2048 total in 2 blocks; 728 free (1 chunks); 1320 used: pg_user_mapping_user_server_index
+    index info: 2048 total in 2 blocks; 728 free (1 chunks); 1320 used: pg_subscription_rel_srrelid_srsubid_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_sequence_seqrelid_index
+    index info: 2048 total in 2 blocks; 760 free (2 chunks); 1288 used: pg_conversion_name_nsp_index
+    index info: 2048 total in 2 blocks; 912 free (0 chunks); 1136 used: pg_authid_oid_index
+    index info: 3072 total in 2 blocks; 1200 free (3 chunks); 1872 used: pg_auth_members_member_role_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_subscription_oid_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_parameter_acl_oid_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_tablespace_oid_index
+    index info: 1024 total in 1 blocks; 72 free (0 chunks); 952 used: pg_parameter_acl_parname_index
+    index info: 3072 total in 2 blocks; 1232 free (3 chunks); 1840 used: pg_shseclabel_object_index
+    index info: 1024 total in 1 blocks; 40 free (0 chunks); 984 used: pg_replication_origin_roname_index
+    index info: 2048 total in 2 blocks; 912 free (0 chunks); 1136 used: pg_database_datname_index
+    index info: 2048 total in 2 blocks; 760 free (2 chunks); 1288 used: pg_subscription_subname_index
+    index info: 1024 total in 1 blocks; 40 free (0 chunks); 984 used: pg_replication_origin_roiident_index
+    index info: 3072 total in 2 blocks; 1200 free (3 chunks); 1872 used: pg_auth_members_role_member_index
+    index info: 2048 total in 2 blocks; 912 free (0 chunks); 1136 used: pg_database_oid_index
+    index info: 2048 total in 2 blocks; 912 free (0 chunks); 1136 used: pg_authid_rolname_index
+  WAL record construction: 50200 total in 2 blocks; 6376 free (0 chunks); 43824 used
+  PrivateRefCount: 8192 total in 1 blocks; 2648 free (0 chunks); 5544 used
+  MdSmgr: 8192 total in 1 blocks; 7928 free (0 chunks); 264 used
+  LOCALLOCK hash: 8192 total in 1 blocks; 592 free (0 chunks); 7600 used
+  GUCMemoryContext: 24576 total in 2 blocks; 12744 free (14 chunks); 11832 used
+    GUC hash table: 32768 total in 3 blocks; 12704 free (5 chunks); 20064 used
+  Timezones: 104112 total in 2 blocks; 2648 free (0 chunks); 101464 used
+  ErrorContext: 8192 total in 1 blocks; 7928 free (0 chunks); 264 used
+Grand total: 820344 bytes in 122 blocks; 173144 free (101 chunks); 647200 used
+2023-10-17 06:27:44.761 KST [9784] Ä¡¸íÀû¿À·ù:  ¸Ş¸ğ¸® ºÎÁ·
+2023-10-17 06:27:44.761 KST [9784] »ó¼¼Á¤º¸:  Å©±â°¡ 190ÀÎ ¿äÃ»¿¡¼­ ¿À·ù°¡ ¹ß»ıÇß½À´Ï´Ù. ÇØ´ç ¸Ş¸ğ¸® ÄÁÅØ½ºÆ® "CacheMemoryContext"
+2023-10-17 06:27:45.862 KST [268] Ä¡¸íÀû¿À·ù:  µ¥ÀÌÅÍº£ÀÌ½º ½Ã½ºÅÛÀÌ ÀÚµ¿ º¹±¸ ÀÛ¾÷ ÁßÀÔ´Ï´Ù.
+2023-10-17 06:27:46.038 KST [15060] Ä¡¸íÀû¿À·ù:  µ¥ÀÌÅÍº£ÀÌ½º ½Ã½ºÅÛÀÌ ÀÚµ¿ º¹±¸ ÀÛ¾÷ ÁßÀÔ´Ï´Ù.
+2023-10-17 06:27:46.104 KST [17700] Ä¡¸íÀû¿À·ù:  µ¥ÀÌÅÍº£ÀÌ½º ½Ã½ºÅÛÀÌ ÀÚµ¿ º¹±¸ ÀÛ¾÷ ÁßÀÔ´Ï´Ù.
+2023-10-17 06:27:46.140 KST [19700] Ä¡¸íÀû¿À·ù:  µ¥ÀÌÅÍº£ÀÌ½º ½Ã½ºÅÛÀÌ ÀÚµ¿ º¹±¸ ÀÛ¾÷ ÁßÀÔ´Ï´Ù.
+2023-10-17 06:27:46.219 KST [7372] Ä¡¸íÀû¿À·ù:  µ¥ÀÌÅÍº£ÀÌ½º ½Ã½ºÅÛÀÌ ÀÚµ¿ º¹±¸ ÀÛ¾÷ ÁßÀÔ´Ï´Ù.
+2023-10-17 06:27:46.267 KST [5172] Ä¡¸íÀû¿À·ù:  µ¥ÀÌÅÍº£ÀÌ½º ½Ã½ºÅÛÀÌ ÀÚµ¿ º¹±¸ ÀÛ¾÷ ÁßÀÔ´Ï´Ù.
+2023-10-17 06:27:46.757 KST [18948] Ä¡¸íÀû¿À·ù:  µ¥ÀÌÅÍº£ÀÌ½º ½Ã½ºÅÛÀÌ ÀÚµ¿ º¹±¸ ÀÛ¾÷ ÁßÀÔ´Ï´Ù.
+2023-10-17 06:27:46.807 KST [18648] Ä¡¸íÀû¿À·ù:  µ¥ÀÌÅÍº£ÀÌ½º ½Ã½ºÅÛÀÌ ÀÚµ¿ º¹±¸ ÀÛ¾÷ ÁßÀÔ´Ï´Ù.
+2023-10-17 06:27:46.812 KST [20072] Ä¡¸íÀû¿À·ù:  µ¥ÀÌÅÍº£ÀÌ½º ½Ã½ºÅÛÀÌ ÀÚµ¿ º¹±¸ ÀÛ¾÷ ÁßÀÔ´Ï´Ù.
+2023-10-17 06:27:46.882 KST [17476] ·Î±×:  µ¥ÀÌÅÍº£ÀÌ½º ½Ã½ºÅÛÀÌ ºñÁ¤»óÀûÀ¸·Î Á¾·áµÇ¾úÀ½; ¸¶Áö¸· ¿î¿µ½Ã°£: 2023-10-17 06:26:25 KST
+2023-10-17 06:27:47.313 KST [13840] Ä¡¸íÀû¿À·ù:  µ¥ÀÌÅÍº£ÀÌ½º ½Ã½ºÅÛÀÌ ÀÚµ¿ º¹±¸ ÀÛ¾÷ ÁßÀÔ´Ï´Ù.
+2023-10-17 06:27:48.381 KST [17476] ·Î±×:  µ¥ÀÌÅÍº£ÀÌ½º ½Ã½ºÅÛÀÌ Á¤»óÀûÀ¸·Î Á¾·áµÇÁö ¸øÇß½À´Ï´Ù, ÀÚµ¿ º¹±¸ ÀÛ¾÷À» ÁøÇàÇÕ´Ï´Ù
+2023-10-17 06:27:48.408 KST [17476] ·Î±×:  0/3A90F30¿¡¼­ redo ÀÛ¾÷ ½ÃÀÛµÊ
+2023-10-17 06:27:48.408 KST [17476] ·Î±×:  Àß¸øµÈ ·¹ÄÚµå ±æÀÌ: À§Ä¡ 0/3A91018, ±â´ë°ª 24, ½ÇÀç°ª 0
+2023-10-17 06:27:48.408 KST [17476] ·Î±×:  0/3A90FE0¿¡¼­ redo ÀÛ¾÷ ¿Ï·á, ½Ã½ºÅÛ »ç¿ë·®: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2023-10-17 06:27:48.454 KST [11564] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: end-of-recovery immediate wait
+2023-10-17 06:27:48.557 KST [11564] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 2°³(0.0%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 0.003 s, µ¿±âÈ­½Ã°£: 0.035 s, ÀüÃ¼½Ã°£: 0.124 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 3, ÃÖÀå½Ã°£: 0.013 s, Æò±Õ½Ã°£: 0.012 s; ½ÇÁ¦ÀÛ¾÷·®: 0 kB, ¿¹»óÇÑÀÛ¾÷·®: 0 kB; lsn=0/3A91018, redo lsn=0/3A91018
+2023-10-17 06:32:48.565 KST [11564] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: time
+2023-10-17 06:32:50.531 KST [11564] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 13°³(0.1%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 1.316 s, µ¿±âÈ­½Ã°£: 0.213 s, ÀüÃ¼½Ã°£: 1.967 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 10, ÃÖÀå½Ã°£: 0.038 s, Æò±Õ½Ã°£: 0.022 s; ½ÇÁ¦ÀÛ¾÷·®: 50 kB, ¿¹»óÇÑÀÛ¾÷·®: 50 kB; lsn=0/3A9D9D0, redo lsn=0/3A9D998
+2023-10-17 06:37:48.539 KST [11564] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: time
+2023-10-17 06:37:50.271 KST [11564] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 12°³(0.1%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 0.983 s, µ¿±âÈ­½Ã°£: 0.371 s, ÀüÃ¼½Ã°£: 1.733 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 11, ÃÖÀå½Ã°£: 0.105 s, Æò±Õ½Ã°£: 0.034 s; ½ÇÁ¦ÀÛ¾÷·®: 37 kB, ¿¹»óÇÑÀÛ¾÷·®: 49 kB; lsn=0/3AA6E98, redo lsn=0/3AA6E60
+2023-10-17 06:52:48.288 KST [11564] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: time
+2023-10-17 06:52:49.968 KST [11564] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 12°³(0.1%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 0.981 s, µ¿±âÈ­½Ã°£: 0.308 s, ÀüÃ¼½Ã°£: 1.681 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 12, ÃÖÀå½Ã°£: 0.121 s, Æò±Õ½Ã°£: 0.026 s; ½ÇÁ¦ÀÛ¾÷·®: 63 kB, ¿¹»óÇÑÀÛ¾÷·®: 63 kB; lsn=0/3AB6D00, redo lsn=0/3AB6CC8
+2023-10-17 07:07:49.003 KST [11564] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: time
+2023-10-17 07:07:50.436 KST [11564] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 11°³(0.1%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 0.870 s, µ¿±âÈ­½Ã°£: 0.186 s, ÀüÃ¼½Ã°£: 1.434 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 11, ÃÖÀå½Ã°£: 0.037 s, Æò±Õ½Ã°£: 0.017 s; ½ÇÁ¦ÀÛ¾÷·®: 37 kB, ¿¹»óÇÑÀÛ¾÷·®: 61 kB; lsn=0/3AC0440, redo lsn=0/3AC0408
+2023-10-17 07:17:49.454 KST [11564] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: time
+2023-10-17 07:17:51.084 KST [11564] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 12°³(0.1%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 0.972 s, µ¿±âÈ­½Ã°£: 0.249 s, ÀüÃ¼½Ã°£: 1.630 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 12, ÃÖÀå½Ã°£: 0.154 s, Æò±Õ½Ã°£: 0.021 s; ½ÇÁ¦ÀÛ¾÷·®: 64 kB, ¿¹»óÇÑÀÛ¾÷·®: 64 kB; lsn=0/3AD0528, redo lsn=0/3AD04F0
+2023-10-17 07:52:49.138 KST [11564] ·Î±×:  Ã¼Å©Æ÷ÀÎÆ® ½ÃÀÛ: time
+2023-10-17 07:52:50.700 KST [11564] ·Î±×:  Ã¤Å©Æ÷ÀÎÆ® ÀÛ¾÷¿Ï·á: 9°³(0.1%) ¹öÆÛ ¾¸; 0°³ WAL ÆÄÀÏ Ãß°¡µÊ, 0°³ Áö¿üÀ½, 0°³ ÀçÈ°¿ë; ¾²±â½Ã°£: 0.876 s, µ¿±âÈ­½Ã°£: 0.302 s, ÀüÃ¼½Ã°£: 1.563 s; µ¿±âÈ­ ÆÄÀÏ °³¼ö: 9, ÃÖÀå½Ã°£: 0.081 s, Æò±Õ½Ã°£: 0.034 s; ½ÇÁ¦ÀÛ¾÷·®: 38 kB, ¿¹»óÇÑÀÛ¾÷·®: 61 kB; lsn=0/3AD9FA8, redo lsn=0/3AD9F70

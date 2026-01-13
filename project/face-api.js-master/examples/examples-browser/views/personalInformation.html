@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <script src="/js/commons.js"></script>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.100.2/css/materialize.css">
+  <script type="text/javascript" src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.100.2/js/materialize.min.js"></script>
+</head>
+
+
+<body>
+  <div id="navbar"></div>
+  <div class="center-content page-container">
+
+    <div class="progress" id="loader">
+      <div class="indeterminate"></div>
+    </div>
+
+    <div class="row">
+      <form class="col s12" id="personal-info-form">
+        <div class="row">
+          <div class="input-field col s12">
+            <input id="name" type="text" class="validate" required>
+            <label for="name">이름</label>
+          </div>
+        </div>
+        <div class="row">
+          <div class="input-field col s12">
+            <input id="student_number" type="text" class="validate" required>
+            <label for="student_number">학번</label>
+          </div>
+        </div>
+        <div class="row">
+          <div class="input-field col s12">
+            <input id="password" type="password" class="validate" required>
+            <label for="password">비밀번호</label>
+          </div>
+        </div>
+        <button class="btn waves-effect waves-light" type="submit" name="action">회원가입
+          <i class="material-icons right">send</i>
+        </button>
+      </form>
+    </div>
+    
+  </div>
+
+<script>
+  $(document).ready(function () {
+    renderNavBar('#navbar', 'personal_Information');
+
+    function generateUniqueID() {
+      return Math.random().toString(36).substr(2, 9); // 간단한 Unique ID 생성 방법
+    }
+
+    $('#personal-info-form').on('submit', function(e) {
+      e.preventDefault();
+
+      const name = $('#name').val();
+      const student_number = $('#student_number').val(); 
+      const password = $('#password').val();
+      const uniqueID = generateUniqueID(); // Unique ID 생성
+
+      $.ajax({
+        url: '/personal_information',
+        method: 'POST',
+        contentType: 'application/json',
+        data: JSON.stringify({ name, student_number, password, uniqueID }), 
+        success: function(response) {
+          // 이름을 제외하고 학번과 Unique ID만 webcam_face_landmark_detection 페이지로 전달
+          window.location.href = `/webcam_face_landmark_detection/${student_number}?id=${uniqueID}`;
+        },
+        error: function(error) {
+          alert('정보 저장 중 오류 발생: ' + error.responseText);
+        }
+      });
+    });
+  })
+</script>
+</body>
+
+</html>

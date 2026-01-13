@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <script src="/face-api.js"></script>
+    <script src="/js/commons.js"></script>
+    <script src="/js/faceDetectionControls.js"></script>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.100.2/css/materialize.css">
+    <script type="text/javascript" src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.100.2/js/materialize.min.js"></script>
+    <script src="https://docs.opencv.org/master/opencv.js"></script>
+</head>
+
+<body>
+    <div id="navbar"></div>
+    <div class="center-content page-container">
+        <div style="position: relative" class="margin">
+            <video onloadedmetadata="onPlay()" id="inputVideo" autoplay muted playsinline></video>
+            <canvas id="overlay"></canvas>
+        </div>
+        <button id="captureButton"
+            style="position: fixed; bottom: 50px; left: 50%; transform: translateX(-50%); z-index: 2;">Capture</button>
+    </div>
+
+    <script>
+        let detectionActive = true;
+        let showFaceDetection = true;
+        let showFaceLandmarks = true;
+
+        function getStudentNumberFromURL() {
+            const pathSegments = window.location.pathname.split('/');
+            return pathSegments[pathSegments.length - 1];
+        }
+
+        const student_number = getStudentNumberFromURL();
+        console.log("Received student_number:", student_number);
+
+        function toggleFaceDetection() {
+            showFaceDetection = !showFaceDetection;
+        }
+
+        function toggleFaceLandmarks() {
+            showFaceLandmarks = !showFaceLandmarks;
+        }
+
+        async function onPlay() {
+            const videoEl = document.getElementById('inputVideo');
+            const canvas = $('#overlay').get(0);
+            const ctx = canvas.getContext('2d');
+            if (videoEl.paused || videoEl.ended || !detectionActive) return setTimeout(() => onPlay());
+
+            const options = new faceapi.TinyFaceDetectorOptions({ inputSize: 608, scoreThreshold: 0.8 });
+            const result = await faceapi.detectSingleFace(videoEl, options).withFaceLandmarks();
+
+            // 비디오 오른쪽 상단에 그릴 원의 위치와 반지름 설정
+            const circleRadius = 15;
+            const circleX = canvas.width - 20;
+            const circleY = 20;
+
+            if (result) {
+                const dims = faceapi.matchDimensions(canvas, videoEl, true);
+                const resizedResult = faceapi.resizeResults(result, dims);
+                ctx.beginPath();
+                ctx.arc(circleX, circleY, circleRadius, 0, 2 * Math.PI, false);
+                ctx.fillStyle = 'green';
+                ctx.fill();
+            } else {
+                ctx.beginPath();
+                ctx.arc(circleX, circleY, circleRadius, 0, 2 * Math.PI, false);
+                ctx.fillStyle = 'red';
+                ctx.fill();
+            }
+            requestAnimationFrame(onPlay);
+        }
+
+        function runPhotoScript(student_number, callback) {
+            $.ajax({
+                url: `/webcam_face_landmark_detection/${student_number}/run_photo_script`,
+                method: 'POST',
+                success: function (response) {
+                    callback(response.message);
+                },
+                error: function (error) {
+                    console.error('Error running the photo script:', error);
+                }
+            });
+        }
+
+        async function run() {
+            await changeFaceDetector(TINY_FACE_DETECTOR);
+            await faceapi.loadFaceLandmarkModel('/');
+            const stream = await navigator.mediaDevices.getUserMedia({ video: {} });
+            const videoEl = $('#inputVideo').get(0);
+            videoEl.srcObject = stream;
+        }
+
+        document.getElementById("captureButton").addEventListener("click", function () {
+            runPhotoScript(student_number, function (response) {
+                console.log(response);
+            });
+        });
+
+        $(document).ready(function () {
+            run()
+        })
+    </script>
+</body>
+
+</html>
